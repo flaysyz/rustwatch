@@ -1,0 +1,6 @@
+aiosqlite
+aiogram
+aiohttp
+python-dateutil
+dotenv
+python-dotenv
